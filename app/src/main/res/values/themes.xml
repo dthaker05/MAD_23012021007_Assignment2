@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light / Day theme using Material3 -->
+    <style name="Theme.QueryQuill" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item> <!-- optional mapping -->
+        <item name="android:windowBackground">@color/backgroundLight</item>
+    </style>
+</resources>
